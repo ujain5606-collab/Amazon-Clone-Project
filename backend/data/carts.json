@@ -3852,5 +3852,29 @@
       }
     ],
     "updatedAt": "2025-11-23T08:54:52.783Z"
+  },
+  {
+    "items": [
+      {
+        "id": "p3",
+        "title": "Books Product #3",
+        "price": 250,
+        "qty": 1,
+        "img": "https://picsum.photos/seed/p3/480/320"
+      }
+    ],
+    "updatedAt": "2026-01-01T19:16:46.826Z"
+  },
+  {
+    "items": [
+      {
+        "id": "p3",
+        "title": "Books Product #3",
+        "price": 250,
+        "qty": 2,
+        "img": "https://picsum.photos/seed/p3/480/320"
+      }
+    ],
+    "updatedAt": "2026-01-01T19:16:48.593Z"
   }
 ]

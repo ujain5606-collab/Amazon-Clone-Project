@@ -7,11 +7,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Serve static files from parent folder (project root) and use `amezone.html` as index
-const staticRoot = path.join(__dirname, '..');
-app.use(express.static(staticRoot, { index: 'amezone.html' }));
+const staticRoot = path.join(__dirname, '..', 'frontend'); // Add 'frontend' here
+app.use(express.static(staticRoot));
 
-// Ensure root path serves the main page explicitly (helps when index resolution fails)
+// Serve amezone.html from the frontend folder
 app.get('/', (req, res) => {
   res.sendFile(path.join(staticRoot, 'amezone.html'));
 });
